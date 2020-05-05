@@ -12,7 +12,7 @@ The process is supported by an semi-automatic workflow:
 
 
 ### Symbolics
-a --> b 
+a --> b   
 If a from the dataset is replaced with b in the ocr result, replace a with b  
 a --> b || c  
 If a from the dataset is replaced with b or c in the ocr result, replace it with the pendant  
