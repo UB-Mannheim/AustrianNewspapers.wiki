@@ -10,6 +10,7 @@ The process is supported by an semi-automatic workflow:
 - s --> ſ 
 - s --> f <-- ſ
 
+### To-Do
 
 ### Symbolics
 a --> b   
@@ -22,7 +23,6 @@ a --> b <-- c
 If a from the dataset is replaced with b in the ocr result, replace it with c  
 (highly risky step, and needs to be checked carefully!!)
 
-
-## Insight and To-Do
+## Insights
 * Artefacts of (possible) preocr process, e.g. ii instead of n, should be cleaned
 
