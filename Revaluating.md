@@ -20,6 +20,8 @@ a <--> b  is the same as a --> b, b --> a
 If a or b from the dataset is replaced with b or a in the ocr result, replace it with the pendant  
 a --> b <-- c  
 If a from the dataset is replaced with b in the ocr result, replace it with c  
+(highly risky step, and needs to be checked carefully!!)
+
 
 ## Insights
 * Artefacts of (possible) preocr process, e.g. ii instead of n, should be cleaned
