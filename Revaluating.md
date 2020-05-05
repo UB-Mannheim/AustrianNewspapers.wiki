@@ -13,13 +13,13 @@ The process is supported by an semi-automatic workflow:
 
 ### Symbolics
 a --> b 
-If a from the dataset is replaced with b in the ocr result, replace a with b
-a --> b || c
-If a from the dataset is replaced with b or c in the ocr result, replace it with the pendant
-a <--> b  is the same as a --> b, b --> a
-If a or b from the dataset is replaced with b or a in the ocr result, replace it with the pendant
-a --> b <-- c
-If a from the dataset is replaced with b in the ocr result, replace it with c
+If a from the dataset is replaced with b in the ocr result, replace a with b  
+a --> b || c  
+If a from the dataset is replaced with b or c in the ocr result, replace it with the pendant  
+a <--> b  is the same as a --> b, b --> a  
+If a or b from the dataset is replaced with b or a in the ocr result, replace it with the pendant  
+a --> b <-- c  
+If a from the dataset is replaced with b in the ocr result, replace it with c  
 
 ## Insights
 * Artefacts of (possible) preocr process, e.g. ii instead of n, should be cleaned
