@@ -23,6 +23,6 @@ If a from the dataset is replaced with b in the ocr result, replace it with c
 (highly risky step, and needs to be checked carefully!!)
 
 
-## Insights
+## Insight and To-Do
 * Artefacts of (possible) preocr process, e.g. ii instead of n, should be cleaned
 
