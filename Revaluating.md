@@ -3,7 +3,7 @@ This site contains information of the revaluating process and the gained insight
 
 The process is supported by an semi-automatic workflow:
 * Revaluating the dataset with trained models, e.g. GT4HistOCR
-* Manually checking the results with GTCheck  
+* Manually checking the results with [GTCheck](https://github.com/JKamlah/GTCheck)
 
 ## Revaluated confusions
 - ¬ --> = || ¬ || ₌ || — || — || - || ⸗ || DOUBLE HYPHEN ||EQUAL TO
