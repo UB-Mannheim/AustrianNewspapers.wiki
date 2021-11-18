@@ -117,3 +117,157 @@ real    69m3,582s
 user    628m1,017s
 sys     224m17,866s
 ```
+
+2nd test with modified command line
+
+```
+(venv3.9) stweil@ocr-01:~/src/github/UB-Mannheim/AustrianNewspapers$ reset
+(venv3.9) stweil@ocr-01:~/src/github/UB-Mannheim/AustrianNewspapers$ time nice ketos train -f page -t list.train -e list.eval -o austriannewspapers -d cuda:0 --threads 32 --lag 20 -r 0.0001 -B 1 -w 0 -s '[1,120,0,1 Cr3,13,32 Do0.1,2 Mp2,2 Cr3,13,32 Do0.1
+,2 Mp2,2 Cr3,9,64 Do0.1,2 Mp2,2 Cr3,9,64 Do0.1,2 S1(1x0)1,3 Lbx200 Do0.1,2 Lbx200 Do.1,2 Lbx200 Do]'
+Building training set  [------------------------------------]  1193/53980  00:00:44[5.4199] Text line "" is empty after transformations 
+Building training set  [------------------------------------]  1220/53980  00:00:44[5.4601] Text line "" is empty after transformations 
+Building training set  [------------------------------------]  1288/53980  00:00:44[5.5276] Text line "" is empty after transformations 
+Building training set  [------------------------------------]  1348/53980  00:00:44[5.5837] Text line "" is empty after transformations 
+Building training set  [------------------------------------]  1349/53980  00:00:44[5.5856] Text line "" is empty after transformations 
+Building training set  [------------------------------------]  1359/53980  00:00:44[5.5915] Text line "" is empty after transformations 
+[5.5919] Text line "" is empty after transformations 
+Building training set  [------------------------------------]  1442/53980  00:00:44[5.6532] Text line "" is empty after transformations 
+Building training set  [------------------------------------]  1445/53980  00:00:44[5.6568] Text line "" is empty after transformations 
+Building training set  [------------------------------------]  1447/53980  00:00:44[5.6592] Text line "" is empty after transformations 
+Building training set  [##----------------------------------]  3804/53980  00:00:42[6.0189] Text line "" is empty after transformations 
+Building training set  [##----------------------------------]  4088/53980  00:00:42[6.2008] Text line "" is empty after transformations 
+[6.2011] Text line "" is empty after transformations 
+Building training set  [##----------------------------------]  4301/53980  00:00:41[6.3401] Text line "" is empty after transformations 
+Building training set  [###---------------------------------]  4645/53980  00:00:32[6.6525] Text line "" is empty after transformations 
+Building training set  [###---------------------------------]  4662/53980  00:00:32[6.6656] Text line "" is empty after transformations 
+Building training set  [###---------------------------------]  4702/53980  00:00:32[6.6964] Text line "" is empty after transformations 
+Building training set  [###---------------------------------]  4716/53980  00:00:32[6.7079] Text line "" is empty after transformations 
+Building training set  [###---------------------------------]  4845/53980  00:00:32[6.8163] Text line "" is empty after transformations 
+Building training set  [####--------------------------------]  6465/53980  00:00:31[9.6205] Text line "" is empty after transformations 
+Building training set  [####--------------------------------]  7310/53980  00:00:34[11.6840] Text line "" is empty after transformations 
+Building training set  [######------------------------------]  9325/53980  00:00:53[17.7361] Text line "" is empty after transformations 
+Building training set  [######------------------------------]  9660/53980  00:00:56[18.9291] Text line "" is empty after transformations 
+Building training set  [##########--------------------------]  15720/53980  00:01:47[50.8938] Text line "" is empty after transformations 
+Building training set  [###########-------------------------]  17410/53980  00:02:00[63.6588] Text line "" is empty after transformations 
+[63.6592] Text line "" is empty after transformations 
+Building training set  [###########-------------------------]  17415/53980  00:02:00[63.7153] Text line "" is empty after transformations 
+[63.7155] Text line "" is empty after transformations 
+Building training set  [#############-----------------------]  19810/53980  00:02:14[84.1980] Text line "" is empty after transformations 
+Building training set  [#############-----------------------]  20215/53980  00:02:15[87.9396] Text line "" is empty after transformations 
+Building training set  [#############-----------------------]  20260/53980  00:02:15[88.3330] Text line "" is empty after transformations 
+Building training set  [#############-----------------------]  20430/53980  00:02:17[89.9166] Text line "" is empty after transformations 
+Building training set  [#############-----------------------]  20505/53980  00:02:17[90.6151] Text line "" is empty after transformations 
+Building training set  [##############----------------------]  21410/53980  00:02:21[99.4895] Text line "" is empty after transformations 
+[99.4896] Text line "" is empty after transformations 
+[99.4897] Text line "" is empty after transformations 
+Building training set  [##############----------------------]  21415/53980  00:02:21[99.5623] Text line "" is empty after transformations 
+[99.5624] Text line "" is empty after transformations 
+[99.5624] Text line "" is empty after transformations 
+[99.5625] Text line "" is empty after transformations 
+[99.5625] Text line "" is empty after transformations 
+Building training set  [##############----------------------]  21425/53980  00:02:21[99.5884] Text line "" is empty after transformations 
+Building training set  [##############----------------------]  22105/53980  00:02:24[106.5605] Text line "" is empty after transformations 
+Building training set  [##############----------------------]  22195/53980  00:02:24[107.5499] Text line "" is empty after transformations 
+Building training set  [##############----------------------]  22230/53980  00:02:24[107.9135] Text line "" is empty after transformations 
+Building training set  [##############----------------------]  22415/53980  00:02:25[109.7858] Text line "" is empty after transformations 
+Building training set  [###############---------------------]  22740/53980  00:02:27[113.3687] Text line "" is empty after transformations 
+Building training set  [###############---------------------]  23710/53980  00:02:29[123.6277] Text line "" is empty after transformations 
+Building training set  [###############---------------------]  23715/53980  00:02:29[123.6914] Text line "" is empty after transformations 
+Building training set  [##################------------------]  27400/53980  00:02:43[174.9981] Text line "" is empty after transformations 
+Building training set  [##################------------------]  28185/53980  00:02:45[187.2889] Text line "" is empty after transformations 
+[187.2891] Text line "" is empty after transformations 
+Building training set  [###################-----------------]  28865/53980  00:02:46[198.3607] Text line "" is empty after transformations 
+Building training set  [####################----------------]  30690/53980  00:02:49[229.3225] No boundary given for line 
+Building training set  [#####################---------------]  31775/53980  00:02:49[248.7394] No boundary given for line 
+Building training set  [#####################---------------]  31830/53980  00:02:49[249.7704] No boundary given for line 
+Building training set  [#######################-------------]  34535/53980  00:02:45[300.2663] Text line "" is empty after transformations 
+Building training set  [#########################-----------]  38285/53980  00:02:31[376.4473] Text line "" is empty after transformations 
+[376.4474] Text line "" is empty after transformations 
+[376.5285] Text line "" is empty after transformations 
+Building training set  [#########################-----------]  38390/53980  00:02:31[378.7820] Text line "" is empty after transformations 
+Building training set  [#########################-----------]  38415/53980  00:02:30[379.3506] Text line "" is empty after transformations 
+Building training set  [#########################-----------]  38845/53980  00:02:29[388.8674] Text line "" is empty after transformations 
+Building training set  [##########################----------]  39100/53980  00:02:27[394.4711] Text line "" is empty after transformations 
+[394.4713] Text line "" is empty after transformations 
+Building training set  [##########################----------]  40090/53980  00:02:22[416.7219] Text line "" is empty after transformations 
+[416.7220] Text line "" is empty after transformations 
+Building training set  [############################--------]  42265/53980  00:02:12[486.7281] Text line "" is empty after transformations 
+Building training set  [############################--------]  42340/53980  00:02:12[489.9111] Text line "" is empty after transformations 
+[489.9112] Text line "" is empty after transformations 
+Building training set  [############################--------]  42350/53980  00:02:12[490.0899] Text line "" is empty after transformations 
+Building training set  [############################--------]  42360/53980  00:02:12[490.4746] Text line "" is empty after transformations 
+Building training set  [############################--------]  42365/53980  00:02:12[490.6931] Text line "" is empty after transformations 
+Building training set  [############################--------]  42370/53980  00:02:12[490.8640] Text line "" is empty after transformations 
+Building training set  [############################--------]  42380/53980  00:02:12[491.2308] Text line "" is empty after transformations 
+[491.2309] Text line "" is empty after transformations 
+Building training set  [############################--------]  42385/53980  00:02:12[491.6978] Text line "" is empty after transformations 
+Building training set  [############################--------]  42400/53980  00:02:12[492.0886] Text line "" is empty after transformations 
+Building training set  [############################--------]  42405/53980  00:02:12[492.2673] Text line "" is empty after transformations 
+[492.2674] Text line "" is empty after transformations 
+Building training set  [############################--------]  42415/53980  00:02:12[492.7701] Text line "" is empty after transformations 
+Building training set  [############################--------]  42425/53980  00:02:12[493.0587] Text line "" is empty after transformations 
+[493.0588] Text line "" is empty after transformations 
+Building training set  [############################--------]  42435/53980  00:02:12[493.4583] Text line "" is empty after transformations 
+Building training set  [############################--------]  42440/53980  00:02:12[493.7949] Text line "" is empty after transformations 
+[493.8640] Text line "" is empty after transformations 
+Building training set  [############################--------]  42450/53980  00:02:12[494.0369] Text line "" is empty after transformations 
+Building training set  [############################--------]  42455/53980  00:02:12[494.2519] Text line "" is empty after transformations 
+Building training set  [############################--------]  42460/53980  00:02:12[494.5990] Text line "" is empty after transformations 
+[494.5992] Text line "" is empty after transformations 
+Building training set  [############################--------]  43050/53980  00:02:09[517.9345] Text line "" is empty after transformations 
+Building training set  [##############################------]  46015/53980  00:01:49[637.7727] Text line "" is empty after transformations 
+Building training set  [###############################-----]  47535/53980  00:01:34[701.6049] Text line "" is empty after transformations 
+Building training set  [#################################---]  49825/53980  00:01:06[801.3096] Text line "" is empty after transformations 
+Building training set  [##################################--]  52005/53980  00:00:33[898.7751] Text line "" is empty after transformations 
+Building training set  [##################################--]  52020/53980  00:00:33[899.4902] Text line "" is empty after transformations 
+[899.4903] Text line "" is empty after transformations 
+[899.4903] Text line "" is empty after transformations 
+Building training set  [####################################]  53980/53980          
+Building validation set  [####--------------------------------]  564/4813[990.4600] Text line "" is empty after transformations 
+Building validation set  [#####-------------------------------]  678/4813[990.5313] Text line "" is empty after transformations 
+Building validation set  [#####-------------------------------]  802/4813[990.6373] Text line "" is empty after transformations 
+Building validation set  [####################################]  4813/4813          [993.2221] alphabet mismatch: chars in training set only: {'ř', 'ɔ', '~', 'ő', '⁵', '⬤', '⅐', '⅖', '⅔', '≅', '△', 'É', '▲', 'ʞ', '⁸', '⅙', 'ž', '”', 'ë', '⁰', '◼', '–', '⅚', '⁹', '⅓', 'Š', '’', '✤', 'Ô', '±', '‚', 'ò', 'ê', '†', '⸫', '◯', 'ó', '³', 'È', 'â', 'ñ', '₈', 'æ', 'û', '⁶', '₆', '✕', '‘', '¹', '₄', '⁷', '⁴', '°', 'ô', '⅕', '－'} (not included in accuracy test during training) 
+[993.2223] alphabet mismatch: chars in validation set only: {'ō'} (not trained) 
+Initializing model ✓
+stage 1/∞  [####################################]  53882/53882          
+Traceback (most recent call last):
+  File "/home/stweil/src/github/mittagessen/kraken/venv3.9/bin/ketos", line 10, in <module>
+    sys.exit(cli())
+  File "/home/stweil/src/github/mittagessen/kraken/venv3.9/lib/python3.9/site-packages/click/core.py", line 1128, in __call__
+    return self.main(*args, **kwargs)
+  File "/home/stweil/src/github/mittagessen/kraken/venv3.9/lib/python3.9/site-packages/click/core.py", line 1053, in main
+    rv = self.invoke(ctx)
+  File "/home/stweil/src/github/mittagessen/kraken/venv3.9/lib/python3.9/site-packages/click/core.py", line 1659, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+  File "/home/stweil/src/github/mittagessen/kraken/venv3.9/lib/python3.9/site-packages/click/core.py", line 1395, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+  File "/home/stweil/src/github/mittagessen/kraken/venv3.9/lib/python3.9/site-packages/click/core.py", line 754, in invoke
+    return __callback(*args, **kwargs)
+  File "/home/stweil/src/github/mittagessen/kraken/venv3.9/lib/python3.9/site-packages/click/decorators.py", line 26, in new_func
+    return f(get_current_context(), *args, **kwargs)
+  File "/home/stweil/src/github/mittagessen/kraken/venv3.9/lib/python3.9/site-packages/kraken/ketos.py", line 604, in train
+    trainer.run(_print_eval, _draw_progressbar)
+  File "/home/stweil/src/github/mittagessen/kraken/venv3.9/lib/python3.9/site-packages/kraken/lib/train.py", line 498, in run
+    eval_res = self.evaluator(self.model, self.val_set, self.device)
+  File "/home/stweil/src/github/mittagessen/kraken/venv3.9/lib/python3.9/site-packages/kraken/lib/train.py", line 373, in recognition_evaluator_fn
+    chars, error = compute_error(rec, val_loader)
+  File "/home/stweil/src/github/mittagessen/kraken/venv3.9/lib/python3.9/site-packages/kraken/lib/dataset.py", line 265, in compute_error
+    preds = model.predict_string(batch['image'], batch['seq_lens'])
+  File "/home/stweil/src/github/mittagessen/kraken/venv3.9/lib/python3.9/site-packages/kraken/lib/models.py", line 116, in predict_string
+    o, olens = self.forward(line, lens)
+  File "/home/stweil/src/github/mittagessen/kraken/venv3.9/lib/python3.9/site-packages/kraken/lib/models.py", line 79, in forward
+    o, olens = self.nn.nn(line, lens)
+  File "/home/stweil/src/github/mittagessen/kraken/venv3.9/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1102, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/stweil/src/github/mittagessen/kraken/venv3.9/lib/python3.9/site-packages/kraken/lib/layers.py", line 27, in forward
+    inputs = module(*inputs)
+  File "/home/stweil/src/github/mittagessen/kraken/venv3.9/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1102, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/stweil/src/github/mittagessen/kraken/venv3.9/lib/python3.9/site-packages/torch/utils/data/_utils/signal_handling.py", line 66, in handler
+    _error_if_any_worker_fails()
+RuntimeError: DataLoader worker (pid 3137907) is killed by signal: Killed. 
+
+real    72m27,371s
+user    311m7,803s
+sys     274m42,800s
+```
