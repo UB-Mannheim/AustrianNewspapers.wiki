@@ -2,7 +2,7 @@ Welcome to the AustrianNewspapers wiki!
 
 ## Training Kraken with AustrianNewspapers
 
-It was tested on 2021-11-18 with latest AustrianNewspapers and Kraken from GitHub.
+It was tested on 2021-11-18 with latest AustrianNewspapers and Kraken from GitHub. A test with 64 GiB RAM and `--preload` fails early:
 
 ```
 ls TrainingSet_ONB_Newseye_GT_M1+/*xml >list.train
@@ -118,12 +118,10 @@ user    628m1,017s
 sys     224m17,866s
 ```
 
-2nd test with modified command line
+The 2nd test with modified command line (no `--preload`), 64 GiB RAM and 8 GiB swap fails with out of memory after stage 1 during the validation:
 
 ```
-(venv3.9) stweil@ocr-01:~/src/github/UB-Mannheim/AustrianNewspapers$ reset
-(venv3.9) stweil@ocr-01:~/src/github/UB-Mannheim/AustrianNewspapers$ time nice ketos train -f page -t list.train -e list.eval -o austriannewspapers -d cuda:0 --threads 32 --lag 20 -r 0.0001 -B 1 -w 0 -s '[1,120,0,1 Cr3,13,32 Do0.1,2 Mp2,2 Cr3,13,32 Do0.1
-,2 Mp2,2 Cr3,9,64 Do0.1,2 Mp2,2 Cr3,9,64 Do0.1,2 S1(1x0)1,3 Lbx200 Do0.1,2 Lbx200 Do.1,2 Lbx200 Do]'
+time nice ketos train -f page -t list.train -e list.eval -o austriannewspapers -d cuda:0 --threads 32 --lag 20 -r 0.0001 -B 1 -w 0 -s '[1,120,0,1 Cr3,13,32 Do0.1,2 Mp2,2 Cr3,13,32 Do0.1,2 Mp2,2 Cr3,9,64 Do0.1,2 Mp2,2 Cr3,9,64 Do0.1,2 S1(1x0)1,3 Lbx200 Do0.1,2 Lbx200 Do.1,2 Lbx200 Do]'
 Building training set  [------------------------------------]  1193/53980  00:00:44[5.4199] Text line "" is empty after transformations 
 Building training set  [------------------------------------]  1220/53980  00:00:44[5.4601] Text line "" is empty after transformations 
 Building training set  [------------------------------------]  1288/53980  00:00:44[5.5276] Text line "" is empty after transformations 
@@ -265,9 +263,35 @@ Traceback (most recent call last):
     return forward_call(*input, **kwargs)
   File "/home/stweil/src/github/mittagessen/kraken/venv3.9/lib/python3.9/site-packages/torch/utils/data/_utils/signal_handling.py", line 66, in handler
     _error_if_any_worker_fails()
-RuntimeError: DataLoader worker (pid 3137907) is killed by signal: Killed. 
+RuntimeError: DataLoader worker (pid 3137907) is killed by signal: Killed.
 
 real    72m27,371s
 user    311m7,803s
 sys     274m42,800s
+```
+
+For the 3rd test, the available memory was increased. 64 GiB RAM und 40 GiB swap seems to be sufficient and are nearly filled completely during validation at the end of a stage. Training requires about an hour per epoch.
+
+```
+time nice ketos train -f page -t list.train -e list.eval -o austriannewspapers -d cuda:0 --threads 32 --lag 20 -r 0.0001 -B 1 -w 0 -s '[1,120,0,1 Cr3,13,32 Do0.1,2 Mp2,2 Cr3,13,32 Do0.1,2 Mp2,2 Cr3,9,64 Do0.1,2 Mp2,2 Cr3,9,64 Do0.1,2 S1(1x0)1,3 Lbx200 Do0.1,2 Lbx200 Do.1,2 Lbx200 Do]'
+[...]
+Initializing model ✓
+stage 1/∞  [####################################]  53882/53882          Accuracy report (1) 0.9592 171710 7000
+stage 2/∞  [####################################]  53882/53882          Accuracy report (2) 0.9715 171689 4890
+stage 3/∞  [####################################]  53882/53882          Accuracy report (3) 0.9742 171834 4425
+stage 4/∞  [####################################]  53882/53882          Accuracy report (4) 0.9792 171575 3570
+stage 5/∞  [####################################]  53882/53882          Accuracy report (5) 0.9801 171715 3414
+stage 6/∞  [####################################]  53882/53882          Accuracy report (6) 0.9816 171639 3163
+stage 7/∞  [####################################]  53882/53882          Accuracy report (7) 0.9824 171679 3024
+stage 8/∞  [####################################]  53882/53882          Accuracy report (8) 0.9828 171697 2961
+stage 9/∞  [####################################]  53882/53882          Accuracy report (9) 0.9830 171636 2921
+stage 10/∞  [####################################]  53882/53882          Accuracy report (10) 0.9838 171772 2790
+stage 11/∞  [####################################]  53882/53882          Accuracy report (11) 0.9842 171759 2711
+stage 12/∞  [####################################]  53882/53882          Accuracy report (12) 0.9843 171793 2699
+stage 13/∞  [####################################]  53882/53882          Accuracy report (13) 0.9829 171695 2943
+stage 14/∞  [####################################]  53882/53882          Accuracy report (14) 0.9847 171794 2620
+stage 15/∞  [####################################]  53882/53882          Accuracy report (15) 0.9844 171733 2683
+stage 16/∞  [####################################]  53882/53882          Accuracy report (16) 0.9854 171912 2508
+stage 17/∞  [####################################]  53882/53882          Accuracy report (17) 0.9850 171734 2584
+stage 18/∞  [------------------------------------]  385/53882  01:01:16  
 ```
