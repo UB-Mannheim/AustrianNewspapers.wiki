@@ -293,5 +293,84 @@ stage 14/∞  [####################################]  53882/53882          Accur
 stage 15/∞  [####################################]  53882/53882          Accuracy report (15) 0.9844 171733 2683
 stage 16/∞  [####################################]  53882/53882          Accuracy report (16) 0.9854 171912 2508
 stage 17/∞  [####################################]  53882/53882          Accuracy report (17) 0.9850 171734 2584
-stage 18/∞  [------------------------------------]  385/53882  01:01:16  
+stage 18/∞  [####################################]  53882/53882          Accuracy report (18) 0.9850 171754 2570
+stage 19/∞  [####################################]  53882/53882          Accuracy report (19) 0.9849 171822 2595
+stage 20/∞  [####################################]  53882/53882          Accuracy report (20) 0.9844 171761 2687
+stage 21/∞  [####################################]  53882/53882          Accuracy report (21) 0.9850 171839 2576
+stage 22/∞  [####################################]  53882/53882          Accuracy report (22) 0.9852 171711 2545
+stage 23/∞  [####################################]  53882/53882           Accuracy report (23) 0.9850 171831 2581
+stage 24/∞  [####################################]  53882/53882           Accuracy report (24) 0.9855 171714 2493
+stage 25/∞  [####################################]  53882/53882           Accuracy report (25) 0.9851 171610 2554
+stage 26/∞  [####################################]  53882/53882           Accuracy report (26) 0.9850 171660 2570
+stage 27/∞  [####################################]  53882/53882           Accuracy report (27) 0.9856 171819 2479
+stage 28/∞  [####################################]  53882/53882           Accuracy report (28) 0.9855 171747 2495
+stage 29/∞  [####################################]  53882/53882           Accuracy report (29) 0.9850 171765 2577
+stage 30/∞  [####################################]  53882/53882           Accuracy report (30) 0.9851 171795 2559
+stage 31/∞  [####################################]  53882/53882           Accuracy report (31) 0.9853 171670 2524
+stage 32/∞  [####################################]  53882/53882           Accuracy report (32) 0.9846 171682 2644
+stage 33/∞  [####################################]  53882/53882           Accuracy report (33) 0.9853 171741 2520
+stage 34/∞  [####################################]  53882/53882           Accuracy report (34) 0.9856 171765 2478
+stage 35/∞  [####################################]  53882/53882           Accuracy report (35) 0.9852 171904 2548
+stage 36/∞  [####################################]  53882/53882           Accuracy report (36) 0.9856 171801 2473
+stage 37/∞  [####################################]  53882/53882           Accuracy report (37) 0.9849 171932 2600
+stage 38/∞  [####################################]  53882/53882           Accuracy report (38) 0.9854 171744 2511
+stage 39/∞  [####################################]  53882/53882           Accuracy report (39) 0.9851 171842 2569
+stage 40/∞  [####################################]  53882/53882           Accuracy report (40) 0.9847 171712 2620
+stage 41/∞  [####################################]  53882/53882           Accuracy report (41) 0.9854 171709 2501
+stage 42/∞  [####################################]  53882/53882           Accuracy report (42) 0.9853 171690 2523
+stage 43/∞  [####################################]  53882/53882           Accuracy report (43) 0.9833 171674 2862
+stage 44/∞  [####################################]  53882/53882           Accuracy report (44) 0.9855 171717 2498
+
+Moving best model austriannewspapers_36.mlmodel (0.9856054186820984) to austriannewspapers_best.mlmodel
+
+real    2261m28,446s
+user    11756m21,598s
+sys     12025m18,217s
+
+ls -lt austriannewspapers_*
+-rw-r--r-- 1 stweil stweil 16242901 20. Nov 10:30 austriannewspapers_best.mlmodel
+-rw-r--r-- 1 stweil stweil 16243149 20. Nov 10:30 austriannewspapers_44.mlmodel
+-rw-r--r-- 1 stweil stweil 16243118 20. Nov 09:40 austriannewspapers_43.mlmodel
+-rw-r--r-- 1 stweil stweil 16243087 20. Nov 08:49 austriannewspapers_42.mlmodel
+-rw-r--r-- 1 stweil stweil 16243056 20. Nov 07:58 austriannewspapers_41.mlmodel
+-rw-r--r-- 1 stweil stweil 16243025 20. Nov 07:07 austriannewspapers_40.mlmodel
+-rw-r--r-- 1 stweil stweil 16242994 20. Nov 06:16 austriannewspapers_39.mlmodel
+-rw-r--r-- 1 stweil stweil 16242963 20. Nov 05:25 austriannewspapers_38.mlmodel
+-rw-r--r-- 1 stweil stweil 16242932 20. Nov 04:34 austriannewspapers_37.mlmodel
+-rw-r--r-- 1 stweil stweil 16242901 20. Nov 03:43 austriannewspapers_36.mlmodel
+-rw-r--r-- 1 stweil stweil 16242870 20. Nov 02:52 austriannewspapers_35.mlmodel
+-rw-r--r-- 1 stweil stweil 16242840 20. Nov 02:01 austriannewspapers_34.mlmodel
+-rw-r--r-- 1 stweil stweil 16242809 20. Nov 01:10 austriannewspapers_33.mlmodel
+-rw-r--r-- 1 stweil stweil 16242778 20. Nov 00:19 austriannewspapers_32.mlmodel
+-rw-r--r-- 1 stweil stweil 16242747 19. Nov 23:28 austriannewspapers_31.mlmodel
+-rw-r--r-- 1 stweil stweil 16242716 19. Nov 22:37 austriannewspapers_30.mlmodel
+-rw-r--r-- 1 stweil stweil 16242685 19. Nov 21:46 austriannewspapers_29.mlmodel
+-rw-r--r-- 1 stweil stweil 16242654 19. Nov 20:56 austriannewspapers_28.mlmodel
+-rw-r--r-- 1 stweil stweil 16242623 19. Nov 20:05 austriannewspapers_27.mlmodel
+-rw-r--r-- 1 stweil stweil 16242592 19. Nov 19:14 austriannewspapers_26.mlmodel
+-rw-r--r-- 1 stweil stweil 16242561 19. Nov 18:24 austriannewspapers_25.mlmodel
+-rw-r--r-- 1 stweil stweil 16242530 19. Nov 17:32 austriannewspapers_24.mlmodel
+-rw-r--r-- 1 stweil stweil 16242499 19. Nov 16:41 austriannewspapers_23.mlmodel
+-rw-r--r-- 1 stweil stweil 16242468 19. Nov 15:50 austriannewspapers_22.mlmodel
+-rw-r--r-- 1 stweil stweil 16242437 19. Nov 14:59 austriannewspapers_21.mlmodel
+-rw-r--r-- 1 stweil stweil 16242406 19. Nov 14:02 austriannewspapers_20.mlmodel
+-rw-r--r-- 1 stweil stweil 16242376 19. Nov 13:12 austriannewspapers_19.mlmodel
+-rw-r--r-- 1 stweil stweil 16242345 19. Nov 12:21 austriannewspapers_18.mlmodel
+-rw-r--r-- 1 stweil stweil 16242315 19. Nov 11:31 austriannewspapers_17.mlmodel
+-rw-r--r-- 1 stweil stweil 16242285 19. Nov 10:41 austriannewspapers_16.mlmodel
+-rw-r--r-- 1 stweil stweil 16242255 19. Nov 09:50 austriannewspapers_15.mlmodel
+-rw-r--r-- 1 stweil stweil 16242225 19. Nov 08:59 austriannewspapers_14.mlmodel
+-rw-r--r-- 1 stweil stweil 16242195 19. Nov 08:08 austriannewspapers_13.mlmodel
+-rw-r--r-- 1 stweil stweil 16242165 19. Nov 07:18 austriannewspapers_12.mlmodel
+-rw-r--r-- 1 stweil stweil 16242135 19. Nov 06:28 austriannewspapers_11.mlmodel
+-rw-r--r-- 1 stweil stweil 16242105 19. Nov 05:37 austriannewspapers_10.mlmodel
+-rw-r--r-- 1 stweil stweil 16242074 19. Nov 04:46 austriannewspapers_9.mlmodel
+-rw-r--r-- 1 stweil stweil 16242044 19. Nov 03:56 austriannewspapers_8.mlmodel
+-rw-r--r-- 1 stweil stweil 16242014 19. Nov 03:05 austriannewspapers_7.mlmodel
+-rw-r--r-- 1 stweil stweil 16241984 19. Nov 02:14 austriannewspapers_6.mlmodel
+-rw-r--r-- 1 stweil stweil 16241954 19. Nov 01:23 austriannewspapers_5.mlmodel
+-rw-r--r-- 1 stweil stweil 16241924 19. Nov 00:33 austriannewspapers_4.mlmodel
+-rw-r--r-- 1 stweil stweil 16241894 18. Nov 23:41 austriannewspapers_3.mlmodel
+-rw-r--r-- 1 stweil stweil 16241864 18. Nov 22:51 austriannewspapers_2.mlmodel
+-rw-r--r-- 1 stweil stweil 16241834 18. Nov 22:00 austriannewspapers_1.mlmodel
 ```
