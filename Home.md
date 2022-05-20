@@ -2,11 +2,16 @@ Welcome to the AustrianNewspapers wiki!
 
 ## Training Kraken with AustrianNewspapers
 
-It was tested on 2021-11-18 with latest AustrianNewspapers and Kraken from GitHub. A test with 64 GiB RAM and `--preload` fails early:
+It was tested on 2021-11-18 with latest AustrianNewspapers and Kraken from GitHub. Prepare the lists of PAGE XML files for training and evaluation:
 
 ```
 ls TrainingSet_ONB_Newseye_GT_M1+/*xml >list.train
 ls ValidationSet_ONB_Newseye_GT_M1+/*xml >list.eval
+```
+
+A test with 64 GiB RAM and `--preload` fails early:
+
+```
 time nice ketos train -f page -t list.train -e list.eval -o austriannewspapers -d cuda:0 --preload --threads 32 --lag 20 -r 0.0001 -B 1 -w 0 -s '[1,120,0,1 Cr3,13,32 Do0.1,2 Mp2,2 Cr3,13,32 Do0.1,2 Mp2,2 Cr3,9,64 Do0.1,2 Mp2,2 Cr3,9,64 Do0.1,2 S1(1x0)1,3 Lbx200 Do0.1,2 Lbx200 Do.1,2 Lbx200 Do]'
 Building training set  [#-----------------------------------]  2110/53980  00:13:09  [36.8371] Text line "" is empty after transformations 
 Building training set  [#-----------------------------------]  2847/53980  00:14:16  [52.2694] No boundary given for line 
