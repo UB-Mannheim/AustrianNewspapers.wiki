@@ -2,6 +2,8 @@ Welcome to the AustrianNewspapers wiki!
 
 ## Training Kraken with AustrianNewspapers
 
+### 2021-11
+
 It was tested on 2021-11-18 with latest AustrianNewspapers and Kraken from GitHub. Prepare the lists of PAGE XML files for training and evaluation:
 
 ```
@@ -378,4 +380,163 @@ ls -lt austriannewspapers_*
 -rw-r--r-- 1 stweil stweil 16241894 18. Nov 23:41 austriannewspapers_3.mlmodel
 -rw-r--r-- 1 stweil stweil 16241864 18. Nov 22:51 austriannewspapers_2.mlmodel
 -rw-r--r-- 1 stweil stweil 16241834 18. Nov 22:00 austriannewspapers_1.mlmodel
+```
+
+### 2022-05
+
+```
+stweil@ocr-02:~/src/github/UB-Mannheim/AustrianNewspapers$ source venv3.9/bin/activate
+(venv3.9) stweil@ocr-02:~/src/github/UB-Mannheim/AustrianNewspapers$ time nice ketos train -f page -t list.train -e list.eval -o austriannewspapers -d cuda:0 --lag 20 -r 0.0001 -B 1 -w 0 -s '[1,120,0,1 Cr3,13,32 Do0.1,2 Mp2,2 Cr3,13,32 Do0.1,2 Mp2,2 Cr3,9,64 Do0.1,2 Mp2,2 Cr3,9,64 Do0.1,2 S1(1x0)1,3 Lbx200 Do0.1,2 Lbx200 Do.1,2 Lbx200 Do]'
+WARNING:root:Torch version 1.11.0+cu113 has not been tested with coremltools. You may run into unexpected errors. Torch 1.10.2 is the most recent version that has been tested.
+[05/20/22 21:21:06] WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+[05/20/22 21:21:07] WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+[05/20/22 21:21:08] WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+[05/20/22 21:21:09] WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  No boundary given for line                                                                                                                  train.py:351
+                    WARNING  No boundary given for line                                                                                                                  train.py:351
+                    WARNING  No boundary given for line                                                                                                                  train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+[05/20/22 21:21:10] WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  Text line "" is empty after transformations                                                                                                 train.py:351
+                    WARNING  alphabet mismatch: chars in training set only: {'⬤', 'ô', '‘', '‚', '✕', 'ò', '◯', '’', 'Š', '⅙', '⅕', '³', '≅', '⁰', '⁷', 'È', '⅖', 'ř',   train.py:304
+                             '⁸', '⅐', '⁶', 'â', '△', '⸫', 'ê', '◼', '⁹', 'ɔ', 'û', '⁴', '⁵', 'ó', '₈', '†', 'ő', '⅔', 'æ', 'ë', '–', '✤', 'ž', '⅚', '₆', 'Ô', '▲', '°',             
+                             '±', '－', '”', 'ʞ', 'ñ', '₄', '¹', 'É', '⅓', '~'} (not included in accuracy test during training)                                                      
+                    WARNING  alphabet mismatch: chars in validation set only: {'ō'} (not trained)                                                                        train.py:308
+Trainer already configured with model summary callbacks: [<class 'pytorch_lightning.callbacks.rich_model_summary.RichModelSummary'>]. Skipping setting a default `ModelSummary` callback.
+GPU available: True, used: True
+TPU available: False, using: 0 TPU cores
+IPU available: False, using: 0 IPUs
+HPU available: False, using: 0 HPUs
+`Trainer(val_check_interval=1.0)` was configured so validation will run at the end of the training epoch..
+[05/20/22 21:21:23] WARNING  Non-encodable sequence ō... encountered. Advancing one code point.                                                                          codec.py:131
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+┏━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┓
+┃    ┃ Name      ┃ Type                     ┃ Params ┃
+┡━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━┩
+│ 0  │ net       │ MultiParamSequential     │  4.1 M │
+│ 1  │ net.C_0   │ ActConv2D                │  1.3 K │
+│ 2  │ net.Do_1  │ Dropout                  │      0 │
+│ 3  │ net.Mp_2  │ MaxPool                  │      0 │
+│ 4  │ net.C_3   │ ActConv2D                │ 40.0 K │
+│ 5  │ net.Do_4  │ Dropout                  │      0 │
+│ 6  │ net.Mp_5  │ MaxPool                  │      0 │
+│ 7  │ net.C_6   │ ActConv2D                │ 55.4 K │
+│ 8  │ net.Do_7  │ Dropout                  │      0 │
+│ 9  │ net.Mp_8  │ MaxPool                  │      0 │
+│ 10 │ net.C_9   │ ActConv2D                │  110 K │
+│ 11 │ net.Do_10 │ Dropout                  │      0 │
+│ 12 │ net.S_11  │ Reshape                  │      0 │
+│ 13 │ net.L_12  │ TransposedSummarizingRNN │  1.9 M │
+│ 14 │ net.Do_13 │ Dropout                  │      0 │
+│ 15 │ net.L_14  │ TransposedSummarizingRNN │  963 K │
+│ 16 │ net.Do_15 │ Dropout                  │      0 │
+│ 17 │ net.L_16  │ TransposedSummarizingRNN │  963 K │
+│ 18 │ net.Do_17 │ Dropout                  │      0 │
+│ 19 │ net.O_18  │ LinSoftmax               │ 71.0 K │
+└────┴───────────┴──────────────────────────┴────────┘
+Trainable params: 4.1 M                                                                                                                                                              
+Non-trainable params: 0                                                                                                                                                              
+Total params: 4.1 M                                                                                                                                                                  
+Total estimated model params size (MB): 16                                                                                                                                           
+stage 0/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:34:11 val_accuracy: 0.96013  early_stopping: 0/20 0.96013
+stage 1/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:35:04 val_accuracy: 0.97261  early_stopping: 0/20 0.97261
+stage 2/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:32:39 val_accuracy: 0.97690  early_stopping: 0/20 0.97690
+stage 3/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:33:00 val_accuracy: 0.97981  early_stopping: 0/20 0.97981
+stage 4/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:32:56 val_accuracy: 0.97999  early_stopping: 0/20 0.97999
+stage 5/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:32:14 val_accuracy: 0.98280  early_stopping: 0/20 0.98280
+stage 6/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:32:07 val_accuracy: 0.98406  early_stopping: 0/20 0.98406
+stage 7/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:32:55 val_accuracy: 0.98363  early_stopping: 1/20 0.98406
+stage 8/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:32:37 val_accuracy: 0.98446  early_stopping: 0/20 0.98446
+stage 9/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:34:47 val_accuracy: 0.98415  early_stopping: 1/20 0.98446
 ```
