@@ -4,7 +4,7 @@ Welcome to the AustrianNewspapers wiki!
 
 ### 2021-11
 
-It was tested on 2021-11-18 with latest AustrianNewspapers and Kraken from GitHub. Prepare the lists of PAGE XML files for training and evaluation:
+It was tested on 2021-11-18 with latest [AustrianNewspapers](https://github.com/UB-Mannheim/AustrianNewspapers) and [Kraken](https://github.com/mittagessen/kraken) from GitHub. Prepare the lists of PAGE XML files for training and evaluation:
 
 ```
 ls TrainingSet_ONB_Newseye_GT_M1+/*xml >list.train
@@ -539,4 +539,18 @@ stage 6/∞  ━━━━━━━━━━━━━━━━━━━━━━�
 stage 7/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:32:55 val_accuracy: 0.98363  early_stopping: 1/20 0.98406
 stage 8/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:32:37 val_accuracy: 0.98446  early_stopping: 0/20 0.98446
 stage 9/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:34:47 val_accuracy: 0.98415  early_stopping: 1/20 0.98446
+stage 10/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:32:20 val_accuracy: 0.97640  early_stopping: 2/20 0.98446
+stage 11/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:31:41 val_accuracy: 0.98462  early_stopping: 0/20 0.98462
+stage 12/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:32:46 val_accuracy: 0.98495  early_stopping: 0/20 0.98495
+stage 13/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:32:26 val_accuracy: 0.98457  early_stopping: 1/20 0.98495
+stage 14/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:32:48 val_accuracy: 0.98458  early_stopping: 2/20 0.98495
+stage 15/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:32:07 val_accuracy: 0.98428  early_stopping: 3/20 0.98495
+stage 16/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:32:10 val_accuracy: 0.98499  early_stopping: 0/20 0.98499
+stage 17/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:33:04 val_accuracy: 0.98551  early_stopping: 0/20 0.98551
+stage 18/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:34:53 val_accuracy: 0.98430  early_stopping: 1/20 0.98551
+stage 19/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:35:13 val_accuracy: 0.98513  early_stopping: 2/20 0.98551
+stage 20/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:33:06 val_accuracy: 0.98447  early_stopping: 3/20 0.98551
+stage 21/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:33:54 val_accuracy: 0.98555  early_stopping: 0/20 0.98555
+stage 22/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:34:42 val_accuracy: 0.98514  early_stopping: 1/20 0.98555
+stage 23/∞ ━━━━━━━━━━━━━━━━╺━━━━━━━━━━━━━━━━━━━━━━━ 23709/58692 0:56:33 0:38:39 val_accuracy: 0.98514  early_stopping: 1/20 0.98555
 ```
