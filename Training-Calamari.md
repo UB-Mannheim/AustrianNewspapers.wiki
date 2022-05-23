@@ -1,5 +1,40 @@
 All trainings are run from the working directory of AustrianNewspapers.
 
+## Training on Linux
+
+### Training with CPU (AMD EPYC 7502 32-Core Processor, 64 GiB RAM)
+
+The training process was interrupted manually after 100 steps.
+
+```
+time calamari-train --train PageXML --train.images "TrainingSet_ONB_Newseye_GT_M1+/*.tif" --val PageXML --val.images "ValidationSet_ONB_Newseye_GT_M1+/*.tif"
+[...]
+INFO     2022-05-23 18:34:57,423 tfaip.trainer.callbacks.logger: Start of epoch    1
+ 100/2665 [>.............................] - ETA: 19:28 - loss: 151.4249 - ctc-loss: 151.4249 - loss/mean_epoch: 151.4249 - CER: 1.0249
+[...]
+real	4m3.230s
+user	29m56.892s
+sys	3m35.661s
+```
+
+### Training with GPU (NVidia RTX A5000, 24 GiB RAM)
+
+The training process was interrupted manually after 100 steps.
+
+```
+time calamari-train  --device.gpus 0 --train PageXML --train.images "TrainingSet_ONB_Newseye_GT_M1+/*.tif" --val PageXML --val.images "ValidationSet_ONB_Newseye_GT_M1+/*.tif"
+(--best_models_dir data/frak2021)
+[...]
+INFO     2022-05-23 18:41:38,742 tfaip.trainer.callbacks.logger: Start of epoch    1
+2022-05-23 18:41:42.194654: I tensorflow/stream_executor/cuda/cuda_dnn.cc:369] Loaded cuDNN version 8204
+2022-05-23 18:41:44.164328: I tensorflow/stream_executor/cuda/cuda_blas.cc:1760] TensorFloat-32 will be used for the matrix multiplication. This will only be logged once.
+ 106/2665 [>.............................] - ETA: 2:19 - loss: 154.5983 - ctc-loss: 154.5983 - loss/mean_epoch: 154.5983 - CER: 1.0163
+[...]
+real	3m25.564s
+user	10m2.160s
+sys	1m32.504s
+```
+
 ## Training on MacOS
 
 ### Installation
