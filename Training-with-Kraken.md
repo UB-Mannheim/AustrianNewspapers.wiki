@@ -1,5 +1,3 @@
-Welcome to the AustrianNewspapers wiki!
-
 ## Training Kraken with AustrianNewspapers
 
 ### 2021-11
