@@ -42,8 +42,6 @@ sys	1m32.504s
 Create a Python user configuration file `~/.config/pip/pip.conf` with this content:
 ```
 [global]
-#no-cache-dir = true
-#index-url = https://pypi.org/simple
 extra-index-url = https://digi.bib.uni-mannheim.de/pypi/
                   https://download.pytorch.org/whl/nightly/cpu
 ```
