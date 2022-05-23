@@ -1,4 +1,6 @@
+Welcome to the AustrianNewspapers wiki!
+
 ## Training with AustrianNewspapers
 
-* [[Training Calamari]]
-* [[Training Kraken]]
+* [[Training with Calamari]]
+* [[Training with Kraken]]
