@@ -1,13 +1,27 @@
-## Training on MacOS (M1)
+All trainings are run from the working directory of AustrianNewspapers.
+
+## Training on MacOS
 
 ### Installation
 
+Create a Python user configuration file `~/.config/pip/pip.conf` with this content:
+```
+[global]
+#no-cache-dir = true
+#index-url = https://pypi.org/simple
+extra-index-url = https://digi.bib.uni-mannheim.de/pypi/
+                  https://download.pytorch.org/whl/nightly/cpu
+```
+
+Then install the required Python packages:
 ```
 pip install calamari-ocr
 pip install tensorflow-metal
 ```
 
-### Training with CPU
+### Training with CPU (MacBook Pro M1, 16 GiB RAM)
+
+The training process was interrupted manually after 100 steps.
 
 ```
 time calamari-train --train PageXML --train.images "TrainingSet_ONB_Newseye_GT_M1+/*.tif" --val PageXML --val.images "ValidationSet_ONB_Newseye_GT_M1+/*.tif"
@@ -17,7 +31,9 @@ time calamari-train --train PageXML --train.images "TrainingSet_ONB_Newseye_GT_M
 532,89s user 86,63s system 431% cpu 2:23,73 total
 ```
 
-### Training with GPU
+### Training with GPU (MacBook Pro M1, 16 GiB RAM)
+
+The training process was interrupted manually after 100 steps.
 
 ```
 time calamari-train  --device.gpus 0 --train PageXML --train.images "TrainingSet_ONB_Newseye_GT_M1+/*.tif" --val PageXML --val.images "ValidationSet_ONB_Newseye_GT_M1+/*.tif"
