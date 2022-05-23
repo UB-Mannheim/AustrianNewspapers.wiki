@@ -4,3 +4,4 @@ Welcome to the AustrianNewspapers wiki!
 
 * [[Training with Calamari]]
 * [[Training with Kraken]]
+* [[Training with Tesseract]]
