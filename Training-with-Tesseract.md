@@ -1,0 +1,1 @@
+See https://github.com/tesseract-ocr/tesstrain/wiki/AustrianNewspapers.
