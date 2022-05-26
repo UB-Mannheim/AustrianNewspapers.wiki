@@ -587,5 +587,36 @@ stage 56/∞ ━━━━━━━━━━━━━━━━━━━━━━�
 stage 57/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:34:11 val_accuracy: 0.98447  early_stopping: 5/20 0.98581
 stage 58/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:32:48 val_accuracy: 0.98503  early_stopping: 6/20 0.98581
 stage 59/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:31:53 val_accuracy: 0.98478  early_stopping: 7/20 0.98581
-stage 60/∞ ━━━━╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6309/58692 1:23:56 0:09:56 val_accuracy: 0.98478  early_stopping: 7/20 0.98581
+stage 60/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:32:02 val_accuracy: 0.98477  early_stopping: 8/20 0.98581
+stage 61/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:33:18 val_accuracy: 0.98538  early_stopping: 9/20 0.98581
+stage 62/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:32:01 val_accuracy: 0.98488  early_stopping: 10/20 0.98581
+stage 63/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:32:41 val_accuracy: 0.98533  early_stopping: 11/20 0.98581
+stage 64/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:34:45 val_accuracy: 0.98488  early_stopping: 12/20 0.98581
+stage 65/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:35:07 val_accuracy: 0.98522  early_stopping: 13/20 0.98581
+stage 66/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:32:16 val_accuracy: 0.98546  early_stopping: 14/20 0.98581
+stage 67/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:31:55 val_accuracy: 0.98497  early_stopping: 15/20 0.98581
+stage 68/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:33:01 val_accuracy: 0.98494  early_stopping: 16/20 0.98581
+stage 69/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:33:13 val_accuracy: 0.98489  early_stopping: 17/20 0.98581
+stage 70/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:32:51 val_accuracy: 0.98577  early_stopping: 18/20 0.98581
+stage 71/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:31:54 val_accuracy: 0.98463  early_stopping: 19/20 0.98581
+stage 72/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58692/58692 0:00:00 1:32:24 val_accuracy: 0.98452  early_stopping: 20/20 0.98581
+Moving best model austriannewspapers_52.mlmodel (0.9858119487762451) to austriannewspapers_best.mlmodel
+
+real    6813m24.688s
+user    15739m27.931s
+sys     26308m35.655s
+
+(venv3.9) stweil@ocr-02:~/src/github/UB-Mannheim/AustrianNewspapers$ ls -lt
+total 1173956
+-rw-r--r-- 1 stweil stweil 16243476 May 25 14:54 austriannewspapers_best.mlmodel
+-rw-r--r-- 1 stweil stweil 16244093 May 25 14:54 austriannewspapers_72.mlmodel
+-rw-r--r-- 1 stweil stweil 16244062 May 25 13:22 austriannewspapers_71.mlmodel
+[...]
+-rw-r--r-- 1 stweil stweil      752 May 20 21:14 list.eval
+-rw-r--r-- 1 stweil stweil     8274 May 20 21:14 list.train
+drwxr-xr-x 1 stweil stweil       66 May 20 21:13 venv3.9
+drwxr-xr-x 1 stweil stweil       18 May 20 21:12 gt
+drwxr-xr-x 1 stweil stweil     1240 May 20 21:12 ValidationSet_ONB_Newseye_GT_M1+
+drwxr-xr-x 1 stweil stweil    14152 May 20 21:12 TrainingSet_ONB_Newseye_GT_M1+
+-rw-r--r-- 1 stweil stweil     2372 May 20 21:12 README.md
 ```
