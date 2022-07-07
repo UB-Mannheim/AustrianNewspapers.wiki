@@ -1,5 +1,7 @@
 ## Training Kraken with AustrianNewspapers
 
+Trained models are available from https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/kraken/.
+
 ### 2021-11
 
 It was tested on 2021-11-18 with latest [AustrianNewspapers](https://github.com/UB-Mannheim/AustrianNewspapers) and [Kraken](https://github.com/mittagessen/kraken) from GitHub. Prepare the lists of PAGE XML files for training and evaluation:
