@@ -2,6 +2,8 @@ All trainings are run from the working directory of AustrianNewspapers.
 
 ## Training on Linux
 
+Trained models are available from https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/calamari/.
+
 ### Training with CPU (AMD EPYC 7502 32-Core Processor, 64 GiB RAM)
 
 The training process was interrupted manually after 100 steps.
