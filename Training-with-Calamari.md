@@ -37,6 +37,96 @@ user	10m2.160s
 sys	1m32.504s
 ```
 
+### Training with GPU (NVidia RTX A5000, 24 GiB RAM) – 2022-07-24
+
+This training was run on a different server (ocr-02) and also generated models.
+```
+time calamari-train --device.gpus 0 --train PageXML --train.images TrainingSet_ONB_Newseye_GT_M1+/*.tif --val PageXML --val.images ValidationSet_ONB_Newseye_GT_M1+/*.tif --trainer.output_dir calamari-model --trainer.epochs 999
+INFO     2022-07-24 18:55:36,997             tfaip.util.logging: Logging to 'calamari-model/train.log'
+INFO     2022-07-24 18:55:37,001     calamari_ocr.scripts.train: trainer_params={
+  "epochs": 999,
+  "current_epoch": 0,
+[...]
+  "best_model_prefix": "best",
+  "network": null,
+  "__cls__": "calamari_ocr.ocr.training.params:TrainerParams"
+}
+INFO     2022-07-24 18:55:37,002     tfaip.device.device_config: Setting up device config DeviceConfigParams(gpus=[0], gpu_auto_tune=False, gpu_memory=None, soft_device_placement=True, dist_strategy=<DistributionStrategy.DEFAULT: 'default'>)
+INFO     2022-07-24 18:55:37,919 tfaip.data.pipeline.datapipeli: Preloading: Converting training to raw pipeline.
+INFO     2022-07-24 18:57:38,813 tfaip.data.pipeline.datapipeli: Preloading: Converting evaluation to raw pipeline.
+INFO     2022-07-24 18:57:51,663 tfaip.data.pipeline.datapipeli: Preloading: Converting targets to raw pipeline.
+INFO     2022-07-24 18:57:51,752 tfaip.data.pipeline.datapipeli: Preloading: Converting targets to raw pipeline.
+INFO     2022-07-24 18:57:51,759 calamari_ocr.ocr.training.trai: CODEC: ['', ' ', '!', '#', '%', '&', "'", '(', ')', '*', ',', '-', '.', '/', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9', ':', ';', '=', '?', 'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z', '[', ']', 'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z', '|', '~', '§', '°', '±', '²', '³', '·', '¹', '¼', '½', '¾', 'Ä', 'È', 'É', 'Ô', 'Ö', 'Ü', 'ß', 'à', 'á', 'â', 'ä', 'æ', 'ç', 'è', 'é', 'ê', 'ë', 'ï', 'ñ', 'ò', 'ó', 'ô', 'ö', 'û', 'ü', 'ō', 'ő', 'ř', 'Š', 'Ž', 'ſ', 'ɔ', 'ʃ', 'ʞ', '˙', '–', '—', '‘', '’', '‚', '“', '”', '„', '†', '•', '⁰', '⁴', '⁵', '⁶', '⁷', '⁸', '⁹', '₄', '₆', '₈', '⅐', '⅓', '⅔', '⅕', '⅖', '⅙', '⅚', '⅛', '⅜', '⅝', '⅞', '≅', '▲', '△', '◯', '◻', '◼', '☚', '☛', '✕', '✤', '⬤', '⸗', '⸫', 'ꝛ', '＋', '－', '＝']
+INFO     2022-07-24 18:57:51,759 tfaip.data.pipeline.datapipeli: Preloading: Converting training to raw pipeline.
+WARNING  2022-07-24 18:57:52,196 calamari_ocr.ocr.dataset.image: Invalid line (longer outputs than inputs) (id=TrainingSet_ONB_Newseye_GT_M1+/ONB_nfp_19110701_021/line_1548751721484_210)
+WARNING  2022-07-24 18:57:52,584 calamari_ocr.ocr.dataset.image: Invalid line (longer outputs than inputs) (id=TrainingSet_ONB_Newseye_GT_M1+/ONB_ibn_19110701_022/line_1545920018915_126)
+WARNING  2022-07-24 18:57:53,761 calamari_ocr.ocr.dataset.image: Invalid line (longer outputs than inputs) (id=TrainingSet_ONB_Newseye_GT_M1+/ONB_nfp_19110701_022/line_1548816280516_119)
+WARNING  2022-07-24 18:57:53,928 calamari_ocr.ocr.dataset.image: Invalid line (longer outputs than inputs) (id=TrainingSet_ONB_Newseye_GT_M1+/ONB_nfp_18950706_012/line_1548398603794_77)
+WARNING  2022-07-24 18:57:54,644 calamari_ocr.ocr.dataset.image: Invalid line (longer outputs than inputs) (id=TrainingSet_ONB_Newseye_GT_M1+/ONB_ibn_19110701_022/line_1545915105649_97)
+[...]
+INFO     2022-07-24 18:58:16,630    tfaip.scenario.scenariobase: Total params: 1,566,638
+INFO     2022-07-24 18:58:16,631    tfaip.scenario.scenariobase: Trainable params: 1,566,637
+INFO     2022-07-24 18:58:16,631    tfaip.scenario.scenariobase: Non-trainable params: 1
+INFO     2022-07-24 18:58:16,631    tfaip.scenario.scenariobase: ______________________________________________________________________________________________________________________________________________________
+INFO     2022-07-24 18:58:17,128 tfaip.trainer.callbacks.logger: Start of epoch    1
+INFO     2022-07-24 19:00:24,074 tfaip.model.print_evaluate_lay: Printing evaluation results of 10 instances
+INFO     2022-07-24 19:00:24,090 tfaip.model.print_evaluate_lay: 
+  CER:  0.013333333333333334
+  PRED: '‪bei Einſenkung des Sargs geſprochen werden. Jch will ruhen in dem ſchon vor‬'
+  TRUE: '‪bei Einſenkung des Sargs geſprochen werden. Ich will ruhen in dem ſchon vor‬'
+INFO     2022-07-24 19:00:24,103 tfaip.model.print_evaluate_lay: 
+  CER:  0.0
+  PRED: '‪Jahren gebauten Grab neben meiner verewigten Gemahlin Katharina, wie ich es‬'
+  TRUE: '‪Jahren gebauten Grab neben meiner verewigten Gemahlin Katharina, wie ich es‬'
+INFO     2022-07-24 19:00:24,117 tfaip.model.print_evaluate_lay: 
+  CER:  0.024691358024691357
+  PRED: '‪ihr verſprochen hatte. b. Die Eandestrauer wünſche ich auf 3 Monate beſchränkt zu‬'
+  TRUE: '‪ihr verſprochen hatte. 6. Die Landestrauer wünſche ich auf 3 Monate beſchränkt zu‬'
+INFO     2022-07-24 19:00:24,130 tfaip.model.print_evaluate_lay: 
+  CER:  0.0
+  PRED: '‪ſehen, und nur 10 Tage nach meinem Begräbniß ſoll mit den Glocken geläutet‬'
+  TRUE: '‪ſehen, und nur 10 Tage nach meinem Begräbniß ſoll mit den Glocken geläutet‬'
+INFO     2022-07-24 19:00:24,144 tfaip.model.print_evaluate_lay: 
+  CER:  0.01282051282051282
+  PRED: '‪werden, meine Perſonalien ebenſo einfach in den Kirchen geleſen werden. 7. Jch‬'
+  TRUE: '‪werden, meine Perſonalien ebenſo einfach in den Kirchen geleſen werden. 7. Ich‬'
+INFO     2022-07-24 19:00:24,156 tfaip.model.print_evaluate_lay: 
+  CER:  0.012345679012345678
+  PRED: '‪fterbe als wahrer Chriſt, verzeihe allen meinen Feinden, danke meiner Familie für‬'
+  TRUE: '‪ſterbe als wahrer Chriſt, verzeihe allen meinen Feinden, danke meiner Familie für‬'
+INFO     2022-07-24 19:00:24,162 tfaip.model.print_evaluate_lay: 
+  CER:  0.04054054054054054
+  PRED: '‪ire innige Eiebe, meinen Oienern vom Civil wie vom Militär für ihre treue‬'
+  TRUE: '‪ihre innige Liebe, meinen Dienern vom Civil wie vom Militär für ihre treue‬'
+INFO     2022-07-24 19:00:24,168 tfaip.model.print_evaluate_lay: 
+  CER:  0.012048192771084338
+  PRED: '‪Anhänglichkeit und Eifer in Erfüllung ihrer Pflchten, allen meinen Unterthanen für‬'
+  TRUE: '‪Anhänglichkeit und Eifer in Erfüllung ihrer Pflichten, allen meinen Unterthanen für‬'
+INFO     2022-07-24 19:00:24,174 tfaip.model.print_evaluate_lay: 
+  CER:  0.036585365853658534
+  PRED: '‪ihre Dreue und Gehorſam gegen die Geſete. Jch habe für die Einigkeit, Selbſtſtän⸗‬'
+  TRUE: '‪ihre Treue und Gehorſam gegen die Geſetze. Ich habe für die Einigkeit, Selbſtſtän⸗‬'
+INFO     2022-07-24 19:00:24,180 tfaip.model.print_evaluate_lay: 
+  CER:  0.012658227848101266
+  PRED: '‪digkeit, Ruhe von Deutſchland gelebt, mein Württemberg über Aüles geliebt. Heil‬'
+  TRUE: '‪digkeit, Ruhe von Deutſchland gelebt, mein Württemberg über Alles geliebt. Heil‬'
+INFO     2022-07-24 19:00:28,837 tfaip.trainer.callbacks.benchm: Benchmark results:
++-----------------+----------------------+---------------------+--------------------+----------------------+---------------------+-----------------------+
+|    Benchmark    |     Train Total      |     Train Batch     |    Train Sample    |      Test Total      |      Test Batch     |      Test Sample      |
++-----------------+----------------------+---------------------+--------------------+----------------------+---------------------+-----------------------+
+|    AVG Count    |          1           |         2665        |        3601        |          1           |         2665        |          3601         |
+|   AVG Time Per  |  131.73861646652222  | 0.04716916299000466 | 0.0349085863283428 |  131.7386302947998   | 0.04716916299000466 |   0.0349085863283428  |
+|  AVG Per Second | 0.007590788690680707 |  21.200291389777345 | 28.646247390089385 | 0.007590787893894427 |  21.200291389777345 |   28.646247390089385  |
+|    Last Count   |          1           |         2665        |        3601        |          1           |         226         |          3601         |
+|  Last Time Per  |  131.70751333236694  | 0.04716916299000466 | 0.0349085863283428 |   5.72977089881897   | 0.02481046714613923 | 0.0015571134615460888 |
+| Last Per Second | 0.007592581278764841 |  21.200291389777345 | 28.646247390089385 | 0.17452704788006826  |  40.305569182142975 |   642.2139585172426   |
++-----------------+----------------------+---------------------+--------------------+----------------------+---------------------+-----------------------+
+INFO     2022-07-24 19:00:28,899 tfaip.trainer.callbacks.earlys: Better value of val_CER found. Old = None, Best = 0.06386524438858032
+INFO     2022-07-24 19:00:28,922 tfaip.trainer.callbacks.logger: Results of epoch    1 CER: 0.2832 - ctc-loss: 41.7597 - loss: 41.7597 - loss/mean_epoch: 41.7597 - val_CER: 0.0639 - val_ctc-loss: 8.5366 - val_loss: 8.5366 - val_loss/mean_epoch: 8.5366
+INFO     2022-07-24 19:00:28,937 tfaip.trainer.callbacks.logger: Start of epoch    2
+[...]
+```
+
 ## Training on MacOS
 
 ### Installation
