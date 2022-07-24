@@ -125,6 +125,39 @@ INFO     2022-07-24 19:00:28,899 tfaip.trainer.callbacks.earlys: Better value of
 INFO     2022-07-24 19:00:28,922 tfaip.trainer.callbacks.logger: Results of epoch    1 CER: 0.2832 - ctc-loss: 41.7597 - loss: 41.7597 - loss/mean_epoch: 41.7597 - val_CER: 0.0639 - val_ctc-loss: 8.5366 - val_loss: 8.5366 - val_loss/mean_epoch: 8.5366
 INFO     2022-07-24 19:00:28,937 tfaip.trainer.callbacks.logger: Start of epoch    2
 [...]
+INFO     2022-07-24 19:34:16,150 tfaip.trainer.callbacks.benchm: Benchmark results:
++-----------------+-----------------------+----------------------+----------------------+-----------------------+----------------------+-----------------------+
+|    Benchmark    |      Train Total      |     Train Batch      |     Train Sample     |       Test Total      |      Test Batch      |      Test Sample      |
++-----------------+-----------------------+----------------------+----------------------+-----------------------+----------------------+-----------------------+
+|    AVG Count    |           1           |        45305         |        61217         |           1           |        45305         |         61217         |
+|   AVG Time Per  |   2159.0522861480713  | 0.045726970289074784 | 0.033841259600217805 |   2159.0522968769073  | 0.045726970289074784 |  0.033841259600217805 |
+|  AVG Per Second | 0.0004631661800947318 |  21.868931916508863  |  29.549727516453434  | 0.0004631661777931507 |  21.868931916508863  |   29.549727516453434  |
+|    Last Count   |           1           |         2665         |         3601         |           1           |         226          |          3601         |
+|  Last Time Per  |   126.70879006385803  | 0.04568098866246207  | 0.033807229876551353 |   4.817528009414673   | 0.02080420582695345  | 0.0013056791216027436 |
+| Last Per Second |  0.007892112295413959 |  21.890944773306554  |  29.579471718077635  |   0.2075753369872985  |  48.06720373360386   |   765.8849586049004   |
++-----------------+-----------------------+----------------------+----------------------+-----------------------+----------------------+-----------------------+
+INFO     2022-07-24 19:34:16,214 tfaip.trainer.callbacks.earlys: Early stopping progressed. (remaining iteration without improvement: 1)
+INFO     2022-07-24 19:34:16,214 tfaip.trainer.callbacks.earlys: No better value of val_CER = 0.026566628366708755 found. Keeping best = 0.026074493303894997
+INFO     2022-07-24 19:34:16,214 tfaip.trainer.callbacks.earlys: Early stopping. Reached number of maximum iterations without improvement (5 = 5
+INFO     2022-07-24 19:34:16,220 tfaip.trainer.callbacks.logger: Results of epoch   17 CER: 0.0269 - ctc-loss: 3.9759 - loss: 3.9759 - loss/mean_epoch: 3.9759 - val_CER: 0.0266 - val_ctc-loss: 3.6376 - val_loss: 3.6376 - val_loss/mean_epoch: 3.6376
+INFO     2022-07-24 19:34:16,221 tfaip.trainer.callbacks.benchm: Benchmark results:
++-----------------+-----------------------+-----------------------+-----------------------+-----------------------+-----------------------+-----------------------+
+|    Benchmark    |      Train Total      |      Train Batch      |      Train Sample     |       Test Total      |       Test Batch      |      Test Sample      |
++-----------------+-----------------------+-----------------------+-----------------------+-----------------------+-----------------------+-----------------------+
+|    AVG Count    |           1           |         45305         |         61217         |           1           |         45305         |         61217         |
+|   AVG Time Per  |   2159.123648405075   | 1.009313989384721e-06 | 5.528082003400657e-07 |   2159.123648405075   | 1.009313989384721e-06 | 5.528082003400657e-07 |
+|  AVG Per Second | 0.0004631508717616478 |    990771.960477434   |   1808945.6693747297  | 0.0004631508717616478 |    990771.960477434   |   1808945.6693747297  |
+|    Last Count   |           1           |          2665         |          3601         |           1           |          226          |          3601         |
+|  Last Time Per  |   126.70879006385803  |  0.04568098866246207  |  0.033807229876551353 |   4.817528009414673   |  0.02080420582695345  | 0.0013056791216027436 |
+| Last Per Second |  0.007892112295413959 |   21.890944773306554  |   29.579471718077635  |   0.2075753369872985  |   48.06720373360386   |   765.8849586049004   |
++-----------------+-----------------------+-----------------------+-----------------------+-----------------------+-----------------------+-----------------------+
+INFO     2022-07-24 19:34:16,221 calamari_ocr.ocr.training.trai: Training finished
+2022-07-24 19:34:16.383483: W tensorflow/core/kernels/data/generator_dataset_op.cc:107] Error occurred when finalizing GeneratorDataset iterator: Failed precondition: Python interpreter state is not initialized. The process may be terminated.
+         [[{{node PyFunc}}]]
+
+real    38m41.824s
+user    110m48.328s
+sys     7m26.589s
 ```
 
 ## Training on MacOS
