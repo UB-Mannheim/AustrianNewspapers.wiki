@@ -2,7 +2,7 @@ Welcome to the AustrianNewspapers wiki!
 
 ## Information and statistics
 ### Version 2.0
-* [[2.0 Statistics]]
+* [[2.0.0 Statistics]]
 
 ## Training with AustrianNewspapers
 
