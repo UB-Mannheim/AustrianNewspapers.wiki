@@ -1,1 +1,0 @@
-**This section contains information and descriptions of the data and work prior to the release of version 1.2.0.**
