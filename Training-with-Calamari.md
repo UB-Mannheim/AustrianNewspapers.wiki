@@ -1,10 +1,14 @@
 All trainings are run from the working directory of AustrianNewspapers.
 
+Trained models are available from https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/calamari/.
+This URL provides the results and models for the
+[first training with AustrianNewspapers 1.x](https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/calamari/AustrianNewspapers/)
+and the
+[latest training with AustrianNewspapers 2.0](https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/calamari/AustrianNewspapers/).
+
 # Training with AustrianNewspapers 1.x
 
 ## Training on Linux
-
-Trained models are available from https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/calamari/.
 
 ### Training with CPU (AMD EPYC 7502 32-Core Processor, 64 GiB RAM)
 
