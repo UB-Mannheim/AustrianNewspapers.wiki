@@ -1,6 +1,8 @@
-## Training Kraken with AustrianNewspapers
+# Training Kraken with AustrianNewspapers
 
 Trained models are available from https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/kraken/.
+
+## Training with AustrianNewspapers 1.x
 
 ### 2021-11
 
@@ -621,4 +623,57 @@ drwxr-xr-x 1 stweil stweil       18 May 20 21:12 gt
 drwxr-xr-x 1 stweil stweil     1240 May 20 21:12 ValidationSet_ONB_Newseye_GT_M1+
 drwxr-xr-x 1 stweil stweil    14152 May 20 21:12 TrainingSet_ONB_Newseye_GT_M1+
 -rw-r--r-- 1 stweil stweil     2372 May 20 21:12 README.md
+```
+
+## Training with AustrianNewspapers 2.0
+
+### Training with GPU (NVidia RTX A5000, 24 GiB RAM) – 2023-04-26, ocr-02
+
+GPU Load 15...35 %, GPU Memory 2.8 GiB, time / epoch 1:23 h
+
+```
+(venv-3.9) stweil@ocr-02:~/src/github/UB-Mannheim/AustrianNewspapers/data$ time nice ketos train -f page -t list.train -e list.eval -o austriannewspapers -d cuda:0 --lag 20 -r 0.0001 -B 1 -w 0 -s '[1,120,0,1 Cr3,13,32 Do0.1,2 Mp2,2 Cr3,13,32 Do0.1,2 Mp2,2 Cr3,9,64 Do0.1,2 Mp2,2 Cr3,9,64 Do0.1,2 S1(1x0)1,3 Lbx200 Do0.1,2 Lbx200 Do.1,2 Lbx200 Do]'
+scikit-learn version 1.2.2 is not supported. Minimum required version: 0.17. Maximum required version: 1.1.2. Disabling scikit-learn conversion API.
+[04/26/23 20:47:35] WARNING  alphabet mismatch: chars in training set only: {'ś', 'ř', '□', '³', '⁹', 'ô', 'Š', '●', 'ê', '₂', 'û', '⁰', 'ž', '#', '₁', 'ñ', '⸫', '₉', '⁶', 'ë', '⅙', 'ò', '⁸', train.py:386
+                             'â', 'È', '✕', 'ˢ', '₀', '⅚', '△', '■', '"', '⅕', '₇', '✤', '⅓', '◯', '±', 'æ', 'ó', '’', 'Ô', 'ő', '★', '₃', '₅', '†', 'É', '¹', '≅', '⅖', '○', '◼', '⁷', '⅔',                
+                             '⁴', '₈', '₄', '⅐', '⁄', '‚', '₆', '▲', '⬤', '°', '‘', '⁵'} (not included in accuracy test during training)                                                                    
+                    WARNING  alphabet mismatch: chars in validation set only: {'ō'} (not trained)                                                                                               train.py:390
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+IPU available: False, using: 0 IPUs
+HPU available: False, using: 0 HPUs
+`Trainer(val_check_interval=1.0)` was configured so validation will run at the end of the training epoch..
+You are using a CUDA device ('NVIDIA RTX A5000') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+┏━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃    ┃ Name      ┃ Type                     ┃ Params ┃                 In sizes ┃                Out sizes ┃
+┡━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ 0  │ val_cer   │ CharErrorRate            │      0 │                        ? │                        ? │
+│ 1  │ val_wer   │ WordErrorRate            │      0 │                        ? │                        ? │
+│ 2  │ net       │ MultiParamSequential     │  4.1 M │  [[1, 1, 120, 400], '?'] │   [[1, 187, 1, 50], '?'] │
+│ 3  │ net.C_0   │ ActConv2D                │  1.3 K │  [[1, 1, 120, 400], '?'] │ [[1, 32, 120, 400], '?'] │
+│ 4  │ net.Do_1  │ Dropout                  │      0 │ [[1, 32, 120, 400], '?'] │ [[1, 32, 120, 400], '?'] │
+│ 5  │ net.Mp_2  │ MaxPool                  │      0 │ [[1, 32, 120, 400], '?'] │  [[1, 32, 60, 200], '?'] │
+│ 6  │ net.C_3   │ ActConv2D                │ 40.0 K │  [[1, 32, 60, 200], '?'] │  [[1, 32, 60, 200], '?'] │
+│ 7  │ net.Do_4  │ Dropout                  │      0 │  [[1, 32, 60, 200], '?'] │  [[1, 32, 60, 200], '?'] │
+│ 8  │ net.Mp_5  │ MaxPool                  │      0 │  [[1, 32, 60, 200], '?'] │  [[1, 32, 30, 100], '?'] │
+│ 9  │ net.C_6   │ ActConv2D                │ 55.4 K │  [[1, 32, 30, 100], '?'] │  [[1, 64, 30, 100], '?'] │
+│ 10 │ net.Do_7  │ Dropout                  │      0 │  [[1, 64, 30, 100], '?'] │  [[1, 64, 30, 100], '?'] │
+│ 11 │ net.Mp_8  │ MaxPool                  │      0 │  [[1, 64, 30, 100], '?'] │   [[1, 64, 15, 50], '?'] │
+│ 12 │ net.C_9   │ ActConv2D                │  110 K │   [[1, 64, 15, 50], '?'] │   [[1, 64, 15, 50], '?'] │
+│ 13 │ net.Do_10 │ Dropout                  │      0 │   [[1, 64, 15, 50], '?'] │   [[1, 64, 15, 50], '?'] │
+│ 14 │ net.S_11  │ Reshape                  │      0 │   [[1, 64, 15, 50], '?'] │   [[1, 960, 1, 50], '?'] │
+│ 15 │ net.L_12  │ TransposedSummarizingRNN │  1.9 M │   [[1, 960, 1, 50], '?'] │   [[1, 400, 1, 50], '?'] │
+│ 16 │ net.Do_13 │ Dropout                  │      0 │   [[1, 400, 1, 50], '?'] │   [[1, 400, 1, 50], '?'] │
+│ 17 │ net.L_14  │ TransposedSummarizingRNN │  963 K │   [[1, 400, 1, 50], '?'] │   [[1, 400, 1, 50], '?'] │
+│ 18 │ net.Do_15 │ Dropout                  │      0 │   [[1, 400, 1, 50], '?'] │   [[1, 400, 1, 50], '?'] │
+│ 19 │ net.L_16  │ TransposedSummarizingRNN │  963 K │   [[1, 400, 1, 50], '?'] │   [[1, 400, 1, 50], '?'] │
+│ 20 │ net.Do_17 │ Dropout                  │      0 │   [[1, 400, 1, 50], '?'] │   [[1, 400, 1, 50], '?'] │
+│ 21 │ net.O_18  │ LinSoftmax               │ 75.0 K │   [[1, 400, 1, 50], '?'] │   [[1, 187, 1, 50], '?'] │
+└────┴───────────┴──────────────────────────┴────────┴──────────────────────────┴──────────────────────────┘
+Trainable params: 4.1 M                                                                                                                                                                                     
+Non-trainable params: 0                                                                                                                                                                                     
+Total params: 4.1 M                                                                                                                                                                                         
+Total estimated model params size (MB): 16                                                                                                                                                                  
+stage 0/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 472/54824 0:00:43 • 1:24:56 10.67it/s  early_stopping: 0/20 -inf
 ```
