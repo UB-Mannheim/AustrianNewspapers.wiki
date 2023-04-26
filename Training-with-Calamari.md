@@ -1,5 +1,7 @@
 All trainings are run from the working directory of AustrianNewspapers.
 
+# Training with AustrianNewspapers 1.x
+
 ## Training on Linux
 
 Trained models are available from https://ub-backup.bib.uni-mannheim.de/~stweil/tesstrain/calamari/.
@@ -201,4 +203,16 @@ INFO     2022-05-23 18:05:34,961 tfaip.trainer.callbacks.logger: Start of epoch 
 [...]
  103/2665 [>.............................] - ETA: 48:22 - loss: 153.9839 - ctc-loss: 153.9839 - loss/mean_epoch: 153.9839 - CER: 1.0141
 441,12s user 82,42s system 249% cpu 3:30,17 total
+```
+
+# Training with AustrianNewspapers 2.0
+
+## Training on Linux
+
+### Training with GPU (NVidia RTX A5000, 24 GiB RAM) – 2023-04-26, ocr-02
+
+GPU Load 41 %, GPU Memory 3.5 GiB, time / epoch 2:15 min
+
+```
+cd data && nohup time calamari-train --device.gpus 0 --train PageXML --train.images TrainingSet_ONB_Newseye_GT_M1+/GT-PAGE/*.tif --val PageXML --val.images ValidationSet_ONB_Newseye_GT_M1+/GT-PAGE/*.tif --trainer.output_dir calamari-model --trainer.epochs 999 | tee calamari-training.log
 ```
