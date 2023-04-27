@@ -632,6 +632,13 @@ drwxr-xr-x 1 stweil stweil    14152 May 20 21:12 TrainingSet_ONB_Newseye_GT_M1+
 GPU Load 15...35 %, GPU Memory 2.8 GiB, time / epoch 1:25 h
 
 ```
+# Prepare the training.
+cd data
+ls TrainingSet_ONB_Newseye_GT_M1+/GT-PAGE/*xml >list.train
+ls ValidationSet_ONB_Newseye_GT_M1+/GT-PAGE/*xml >list.eval
+```
+
+```
 (venv-3.9) stweil@ocr-02:~/src/github/UB-Mannheim/AustrianNewspapers/data$ time nice ketos train -f page -t list.train -e list.eval -o austriannewspapers -d cuda:0 --lag 20 -r 0.0001 -B 1 -w 0 -s '[1,120,0,1 Cr3,13,32 Do0.1,2 Mp2,2 Cr3,13,32 Do0.1,2 Mp2,2 Cr3,9,64 Do0.1,2 Mp2,2 Cr3,9,64 Do0.1,2 S1(1x0)1,3 Lbx200 Do0.1,2 Lbx200 Do.1,2 Lbx200 Do]'
 scikit-learn version 1.2.2 is not supported. Minimum required version: 0.17. Maximum required version: 1.1.2. Disabling scikit-learn conversion API.
 [04/26/23 20:47:35] WARNING  alphabet mismatch: chars in training set only: {'ś', 'ř', '□', '³', '⁹', 'ô', 'Š', '●', 'ê', '₂', 'û', '⁰', 'ž', '#', '₁', 'ñ', '⸫', '₉', '⁶', 'ë', '⅙', 'ò', '⁸', train.py:386
@@ -675,12 +682,16 @@ Trainable params: 4.1 M
 Non-trainable params: 0                                                                                                                                                                                     
 Total params: 4.1 M                                                                                                                                                                                         
 Total estimated model params size (MB): 16                                                                                                                                                                  
-stage 0/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╺━━━━━━━━━ 41295/54824 1:04:01 • 0:21:05 10.70it/s  early_stopping: 0/20 -inf
-stage 0/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╺━━━━━━━━━ 41307/54824 1:04:02 • 0:21:10 10.65it/s  early_stopping: 0/20 -inf
-stage 0/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╺━━━━━━━ 44307/54824 1:08:43 • 0:16:32 10.61it/s  early_stopping: 0/20 -inf
-stage 0/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╺━━━━━━ 45495/54824 1:10:35 • 0:14:46 10.53it/s  early_stopping: 0/20 -inf
-stage 0/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╺ 54101/54824 1:23:59 • 0:01:09 10.63it/s  early_stopping: 0/20 -inf
-stage 0/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸ 54815/54824 1:25:06 • 0:00:01 10.54it/s  early_stopping: 0/20 -inf
 stage 0/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:25:07 • 0:00:00 10.54it/s val_accuracy: 0.977 val_word_accuracy: 0.883  early_stopping: 0/20 0.97716
-stage 1/∞ ━━━━━╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7505/54824 0:11:24 • 1:11:23 11.05it/s val_accuracy: 0.977 val_word_accuracy: 0.883  early_stopping: 0/20 0.97716
+stage 1/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:23:36 • 0:00:00 10.90it/s val_accuracy: 0.986 val_word_accuracy: 0.925  early_stopping: 0/20 0.98556
+stage 2/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:22:47 • 0:00:00 11.03it/s val_accuracy: 0.988 val_word_accuracy: 0.934  early_stopping: 0/20 0.98769
+stage 3/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:23:07 • 0:00:00 11.29it/s val_accuracy: 0.989 val_word_accuracy: 0.942  early_stopping: 0/20 0.98904
+stage 4/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:23:11 • 0:00:00 11.24it/s val_accuracy: 0.99 val_word_accuracy: 0.945  early_stopping: 0/20 0.98967
+stage 5/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:23:07 • 0:00:00 11.09it/s val_accuracy: 0.991 val_word_accuracy: 0.95  early_stopping: 0/20 0.99075
+stage 6/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:23:34 • 0:00:00 10.94it/s val_accuracy: 0.991 val_word_accuracy: 0.949  early_stopping: 1/20 0.99075
+stage 7/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:23:07 • 0:00:00 10.87it/s val_accuracy: 0.991 val_word_accuracy: 0.95  early_stopping: 0/20 0.99085
+stage 8/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:23:08 • 0:00:00 11.27it/s val_accuracy: 0.991 val_word_accuracy: 0.953  early_stopping: 0/20 0.99123
+stage 9/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:24:07 • 0:00:00 10.54it/s val_accuracy: 0.991 val_word_accuracy: 0.95  early_stopping: 1/20 0.99123
+stage 10/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:24:54 • 0:00:00 10.69it/s val_accuracy: 0.992 val_word_accuracy: 0.953  early_stopping: 0/20 0.99153
+stage 11/∞ ━━━━━━━━━━━━━━━━━━━━╸━━━━━━━━━━━━━━━━━━━ 28604/54824 0:44:20 • 0:41:02 10.65it/s val_accuracy: 0.992 val_word_accuracy: 0.953  early_stopping: 0/20 0.99153
 ```
