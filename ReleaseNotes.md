@@ -6,6 +6,7 @@ Changes were made to the textual content, baselines, polygonal features, region 
 
 ### Changes to the project structure
 *  Change folder structure and README according to [OCRD-GT-Repo-Template](https://github.com/tboenig/gt-repo-template)
+  * Keep Validation and Trainingsset
 *  Delete gt linepairs
 
 ### Enhancements PAGE-XML
