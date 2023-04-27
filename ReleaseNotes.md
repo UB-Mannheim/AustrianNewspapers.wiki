@@ -4,6 +4,10 @@
 Release 2.0.0 is a revised version according to the OCR-D-GT-Guidelines Level 2. 
 Changes were made to the textual content, baselines, polygonal features, region tags and IDs of the PAGE-XML files as well as to the README and the repo folder structure.
 
+### Changes to the project structure
+*  Change folder structure and README according to [OCRD-GT-Repo-Template](https://github.com/tboenig/gt-repo-template)
+*  Delete gt linepairs
+
 ### Enhancements PAGE-XML
 * Standardisation of glyphs
   * Double oblique hyphen (⸗)
