@@ -775,6 +775,14 @@ stage 45/∞ ━━━━━━━━━━━━━━━━━━━━━━�
 stage 46/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:23:28 • 0:00:00 10.68it/s val_accuracy: 0.992 val_word_accuracy: 0.958  early_stopping: 17/20 0.99251
 stage 47/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:23:18 • 0:00:00 10.78it/s val_accuracy: 0.992 val_word_accuracy: 0.958  early_stopping: 17/20 0.99251
 Validation ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╺━━━━━━━━━ 3816/5016   0:05:47 • 0:01:57 10.26it/s                                               early_stopping: 17/20 0.99251
+stage 47/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:23:18 • 0:00:00 10.78it/s val_accuracy: 0.992 val_word_accuracy: 0.958  early_stopping: 18/20 0.99251
+stage 48/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:23:18 • 0:00:00 10.92it/s val_accuracy: 0.992 val_word_accuracy: 0.957  early_stopping: 19/20 0.99251
+stage 49/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:23:26 • 0:00:00 10.95it/s val_accuracy: 0.992 val_word_accuracy: 0.958  early_stopping: 20/20 0.99251
+Moving best model austriannewspapers_29.mlmodel (0.9925086498260498) to austriannewspapers_best.mlmodel
+
+real    4554m17,818s
+user    11489m52,859s
+sys     18042m2,729s
 ```
 
 
@@ -823,5 +831,13 @@ LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
 └────┴───────────┴──────────────────────────┴────────┴──────────────────────────┴──────────────────────────┘
 Trainable params: 4.1 M                                                                                                                                                                                               Non-trainable params: 0                                                                                                                                                                                               
 Total params: 4.1 M                                                                                                                                                                                                   Total estimated model params size (MB): 16                                                                                                                                                                            
-stage 0/∞ ━━━━━━━━━━━━━╸━━━━━━━━━━━━━━━━━━━━━━━━━━ 18971/54824 0:34:00 • 1:03:43 9.38it/s  early_stopping: 0/10 -inf
+stage 0/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:38:07 • 0:00:00 9.71it/s val_accuracy: 0.981 val_word_accuracy: 0.901  early_stopping: 0/10 0.98058
+stage 1/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:39:17 • 0:00:00 9.45it/s val_accuracy: 0.987 val_word_accuracy: 0.93  early_stopping: 0/10 0.98672
+stage 2/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:38:26 • 0:00:00 9.37it/s val_accuracy: 0.988 val_word_accuracy: 0.935  early_stopping: 0/10 0.98786
+stage 3/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:35:35 • 0:00:00 9.84it/s val_accuracy: 0.99 val_word_accuracy: 0.945  early_stopping: 0/10 0.98961
+stage 4/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:35:29 • 0:00:00 9.64it/s val_accuracy: 0.99 val_word_accuracy: 0.945  early_stopping: 0/10 0.98998
+stage 5/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:35:36 • 0:00:00 9.74it/s val_accuracy: 0.99 val_word_accuracy: 0.946  early_stopping: 0/10 0.99007
+stage 6/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:35:40 • 0:00:00 9.34it/s  val_accuracy: 0.99 val_word_accuracy: 0.946  early_stopping: 0/10 0.99007
+Validation ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸━━━━ 4455/5016   0:07:39 • 0:00:42 13.42it/s                                              early_stopping: 0/10 0.99007
+stage 6/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:35:40 • 0:00:00 9.34it/s val_accuracy: 0.991 val_word_accuracy: 0.952  early_stopping: 0/10 0.99119
 ```
