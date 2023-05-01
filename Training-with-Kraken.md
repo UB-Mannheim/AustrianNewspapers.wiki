@@ -840,4 +840,32 @@ stage 5/∞ ━━━━━━━━━━━━━━━━━━━━━━�
 stage 6/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:35:40 • 0:00:00 9.34it/s  val_accuracy: 0.99 val_word_accuracy: 0.946  early_stopping: 0/10 0.99007
 Validation ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸━━━━ 4455/5016   0:07:39 • 0:00:42 13.42it/s                                              early_stopping: 0/10 0.99007
 stage 6/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:35:40 • 0:00:00 9.34it/s val_accuracy: 0.991 val_word_accuracy: 0.952  early_stopping: 0/10 0.99119
+stage 6/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:35:40 • 0:00:00 9.34it/s val_accuracy: 0.991 val_word_accuracy: 0.952  early_stopping: 0/10 0.99119
+stage 7/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━╸━━━━━━━━━━━━━━ 35158/54824 1:01:37 • 0:33:24 9.81it/s val_accuracy: 0.991 val_word_accuracy: 0.952  early_stopping: 0/10 0.99119
+stage 7/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:35:58 • 0:00:00 9.30it/s val_accuracy: 0.991 val_word_accuracy: 0.953  early_stopping: 0/10 0.99141
+stage 8/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:35:55 • 0:00:00 9.30it/s val_accuracy: 0.992 val_word_accuracy: 0.953  early_stopping: 0/10 0.99152
+stage 9/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:35:56 • 0:00:00 9.53it/s val_accuracy: 0.991 val_word_accuracy: 0.954  early_stopping: 1/10 0.99152
+stage 10/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:35:57 • 0:00:00 9.32it/s val_accuracy: 0.992 val_word_accuracy: 0.955  early_stopping: 0/10 0.99179
+stage 11/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:35:44 • 0:00:00 9.38it/s val_accuracy: 0.992 val_word_accuracy: 0.954  early_stopping: 1/10 0.99179
+stage 12/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:35:44 • 0:00:00 9.64it/s val_accuracy: 0.991 val_word_accuracy: 0.954  early_stopping: 2/10 0.99179
+stage 13/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:35:38 • 0:00:00 9.27it/s val_accuracy: 0.992 val_word_accuracy: 0.954  early_stopping: 3/10 0.99179
+stage 14/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:36:05 • 0:00:00 9.44it/s val_accuracy: 0.992 val_word_accuracy: 0.955  early_stopping: 4/10 0.99179
+stage 15/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:37:33 • 0:00:00 9.56it/s val_accuracy: 0.992 val_word_accuracy: 0.956  early_stopping: 0/10 0.99210
+stage 16/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:37:31 • 0:00:00 9.66it/s val_accuracy: 0.992 val_word_accuracy: 0.953  early_stopping: 1/10 0.99210
+stage 17/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:36:24 • 0:00:00 9.34it/s val_accuracy: 0.992 val_word_accuracy: 0.958  early_stopping: 0/10 0.99245
+stage 18/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:37:13 • 0:00:00 9.51it/s val_accuracy: 0.988 val_word_accuracy: 0.941  early_stopping: 1/10 0.99245
+stage 19/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:37:30 • 0:00:00 9.50it/s val_accuracy: 0.992 val_word_accuracy: 0.956  early_stopping: 2/10 0.99245
+stage 20/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:35:42 • 0:00:00 9.46it/s val_accuracy: 0.991 val_word_accuracy: 0.952  early_stopping: 3/10 0.99245
+stage 21/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:37:08 • 0:00:00 9.26it/s val_accuracy: 0.992 val_word_accuracy: 0.957  early_stopping: 4/10 0.99245
+stage 22/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:38:57 • 0:00:00 9.55it/s val_accuracy: 0.992 val_word_accuracy: 0.957  early_stopping: 5/10 0.99245
+stage 23/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:36:53 • 0:00:00 9.41it/s val_accuracy: 0.992 val_word_accuracy: 0.957  early_stopping: 6/10 0.99245
+stage 24/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:36:03 • 0:00:00 9.63it/s val_accuracy: 0.992 val_word_accuracy: 0.956  early_stopping: 7/10 0.99245
+stage 25/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:35:15 • 0:00:00 9.62it/s val_accuracy: 0.992 val_word_accuracy: 0.954  early_stopping: 8/10 0.99245
+stage 26/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:37:13 • 0:00:00 9.29it/s val_accuracy: 0.991 val_word_accuracy: 0.953  early_stopping: 9/10 0.99245
+stage 27/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54824/54824 1:35:23 • 0:00:00 9.64it/s val_accuracy: 0.992 val_word_accuracy: 0.957  early_stopping: 10/10 0.99245
+Moving best model austriannewspapers_17.mlmodel (0.992448091506958) to austriannewspapers_best.mlmodel
+
+real    2939m36.702s
+user    7959m30.528s
+sys     13192m38.440s
 ```
