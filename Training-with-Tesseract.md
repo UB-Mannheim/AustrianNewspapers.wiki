@@ -31,6 +31,7 @@ mkdir -p data/ONB-ground-truth
 cd data/ONB-ground-truth
 ln -s ~/src/github/UB-Mannheim/AustrianNewspapers/data/TrainingSet_ONB_Newseye_GT_M1+/gt t-gt
 ln -s ~/src/github/UB-Mannheim/AustrianNewspapers/data/ValidationSet_ONB_Newseye_GT_M1+/gt v-gt
+for txt in $(find */ -name "*.txt"); do mv -v $txt ${txt/.txt/.gt.txt}; done
 make MODEL_NAME=ONB unicharset
 make MODEL_NAME=ONB lists
 ```
