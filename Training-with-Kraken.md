@@ -792,7 +792,7 @@ sys     18042m2,729s
 ocr-01, decomposed GT
 
 ```
-(venv3.9) stweil@ocr-01:~/src/github/UB-Mannheim/AustrianNewspapers/data$ time nice ketos train -f page -t list.train -e list.eval -o austriannewspapers -d cuda:0 --lag 10 -r 0.0001 -B 1 -w 0 -s '[1,120,0,1 Cr3,13,32 Do0.1,2 Mp2,2 Cr3,13,32 Do0.1,2 Mp2,2 Cr3,9,64 Do0.1,2 Mp2,2 Cr3,9,64 Do0.1,2 S1(1x0)1,3 Lbx200 Do0.1,2 Lbx200 Do.1,2 Lbx200 Do]'o austriannewspapers -d cuda:0 --lag 10 -r 0.0001 -B 1 -w 0 -s '[1,120,0,1 Cr3,13,
+(venv3.9) stweil@ocr-01:~/src/github/UB-Mannheim/AustrianNewspapers/data$ time nice ketos train -f page -t list.train -e list.eval -o austriannewspapers -d cuda:0 --lag 10 -r 0.0001 -B 1 -w 0 -s '[1,120,0,1 Cr3,13,32 Do0.1,2 Mp2,2 Cr3,13,32 Do0.1,2 Mp2,2 Cr3,9,64 Do0.1,2 Mp2,2 Cr3,9,64 Do0.1,2 S1(1x0)1,3 Lbx200 Do0.1,2 Lbx200 Do.1,2 Lbx200 Do]'
 scikit-learn version 1.2.2 is not supported. Minimum required version: 0.17. Maximum required version: 1.1.2. Disabling scikit-learn conversion API.
 [04/29/23 20:44:52] WARNING  alphabet mismatch: chars in training set only: {'₇', '⁷', '"', '₉', '□', '₈', '‚', '⸫', '⁴', '⁵', '₃', '‘', '₁', '#', '¹', '₀', '◯', '†', '̋', '⁹', '’', '̂', '◼', '₅', '³',   train.py:387
                              '≅', '₄', '★', 'æ', '⬤', '⁶', '●', 'ˢ', '✕', '✤', '₂', '₆', '°', '△', '⁰', '⁸', '̃', '■', '±', '▲', '○'} (not included in accuracy test during training)                                  
