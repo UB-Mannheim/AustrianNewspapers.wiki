@@ -1,7 +1,7 @@
 ## 2.0.0 
 
 ### What's new?
-Release 2.0.0 is a revised version according to the OCR-D-GT-Guidelines Level 2. 
+Release 2.0.0 is a revised version according to the OCR-D GT Guidelines Level 2. 
 Changes were made to the textual content, baselines, polygonal features, region tags and IDs of the PAGE-XML files as well as to the README and the repo folder structure.
 
 ### Changes to the project structure
@@ -30,4 +30,14 @@ Changes were made to the textual content, baselines, polygonal features, region 
 * Correcting reading order
 * Unique IDs based on the new reading order
 
-### Changes compared to release 1.0.0
+### Changes compared to release 1.1.0
+Austrian Newspapers 2.0.0 provides revised transcriptions according to the OCR-D GT Guidelines Level 2. 
+
+Among others these revisions and enhancements include:
+
+|       | [Austrian Newspapers 1.1.0](https://github.com/UB-Mannheim/AustrianNewspapers/releases/tag/1.1.0)| [Austrian Newspapers 2.0.0](https://github.com/UB-Mannheim/AustrianNewspapers) | 
+|:--------:|---------------------------|---------------------------|
+| Amount of "long s" [ſ] | 57.599 | 58.629 |
+| Enhancement in % | - | 1.8 |
+| Amount of "double oblique hyphen" [⸗] | 11.745 | 11.857 |
+| Enhancement in % | - | 0.9 |
